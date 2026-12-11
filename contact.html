@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อ | Portfolio พิชญาภา บัวเหลา</title>
+  <meta name="description" content="ช่องทางการติดต่อ พิชญาภา บัวเหลา อีเมล เบอร์โทรศัพท์ Line Instagram และแบบฟอร์มส่งข้อความ">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#fbf1f2', 100: '#f6dfe2', 200: '#ecbfc5', 300: '#dd929c', 400: '#c9606e',
+              500: '#ae3a4b', 600: '#8f2a3a', 700: '#751f2f', 800: '#5e1a28', 900: '#4a1521'
+            }
+          },
+          fontFamily: { sans: ['Sarabun', 'sans-serif'], display: ['Prompt', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=Sarabun:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-brand-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-display font-semibold text-lg text-brand-700 flex items-center gap-2">
+        <span class="w-9 h-9 rounded-full bg-brand-700 text-white grid place-items-center text-sm">พบ</span>
+        <span>พิชญาภา บัวเหลา</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-1" aria-label="เมนูหลัก">
+        <a href="index.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-stone-600 hover:bg-brand-50 hover:text-brand-700">หน้าแรก</a>
+        <a href="about.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-stone-600 hover:bg-brand-50 hover:text-brand-700">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-stone-600 hover:bg-brand-50 hover:text-brand-700">ผลงาน</a>
+        <a href="activities.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-stone-600 hover:bg-brand-50 hover:text-brand-700">กิจกรรม/เกียรติบัตร</a>
+        <a href="contact.html" aria-current="page" class="px-3 py-2 rounded-full text-sm font-medium transition bg-brand-700 text-white">ติดต่อ</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg text-brand-700 hover:bg-brand-50" aria-label="เปิด/ปิดเมนู">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <nav id="mobileMenu" class="hidden md:hidden border-t border-brand-100 bg-white px-4 py-3 space-y-1" aria-label="เมนูมือถือ">
+      <a href="index.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-stone-600 hover:bg-brand-50">หน้าแรก</a>
+      <a href="about.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-stone-600 hover:bg-brand-50">ประวัติส่วนตัว</a>
+      <a href="projects.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-stone-600 hover:bg-brand-50">ผลงาน</a>
+      <a href="activities.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-stone-600 hover:bg-brand-50">กิจกรรม/เกียรติบัตร</a>
+      <a href="contact.html" aria-current="page" class="block px-3 py-2 rounded-lg text-sm font-medium bg-brand-700 text-white">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= PAGE HEADER ================= -->
+    <section class="bg-gradient-to-r from-brand-800 to-brand-600 text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+        <p class="text-brand-200 text-sm">Contact</p>
+        <h1 class="font-display text-3xl md:text-4xl font-bold mt-1">ติดต่อฉัน</h1>
+        <p class="mt-2 text-brand-100">ยินดีตอบทุกคำถามเกี่ยวกับ Portfolio และการสัมภาษณ์</p>
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-14 grid lg:grid-cols-2 gap-10">
+
+      <!-- ===== ช่องทางติดต่อ ===== -->
+      <div>
+        <h2 class="font-display text-2xl font-bold text-brand-700 mb-6">ช่องทางการติดต่อ</h2>
+        <ul class="space-y-4">
+          <li class="flex items-center gap-4 bg-white rounded-2xl p-4 border border-brand-100 shadow-sm">
+            <span class="w-12 h-12 rounded-xl bg-brand-700 text-white grid place-items-center text-2xl" aria-hidden="true">✉️</span>
+            <div>
+              <p class="text-xs text-stone-500">อีเมล</p>
+              <a href="mailto:pichayapha.portfolio@example.com" class="font-medium hover:text-brand-700">pichayapha.portfolio@example.com</a>
+            </div>
+          </li>
+          <li class="flex items-center gap-4 bg-white rounded-2xl p-4 border border-brand-100 shadow-sm">
+            <span class="w-12 h-12 rounded-xl bg-brand-700 text-white grid place-items-center text-2xl" aria-hidden="true">📞</span>
+            <div>
+              <p class="text-xs text-stone-500">เบอร์โทรศัพท์</p>
+              <a href="tel:0812345678" class="font-medium hover:text-brand-700">081-234-5678</a>
+            </div>
+          </li>
+          <li class="flex items-center gap-4 bg-white rounded-2xl p-4 border border-brand-100 shadow-sm">
+            <span class="w-12 h-12 rounded-xl bg-brand-700 text-white grid place-items-center text-2xl" aria-hidden="true">💬</span>
+            <div>
+              <p class="text-xs text-stone-500">Line ID</p>
+              <p class="font-medium">@pichayapha.b</p>
+            </div>
+          </li>
+          <li class="flex items-center gap-4 bg-white rounded-2xl p-4 border border-brand-100 shadow-sm">
+            <span class="w-12 h-12 rounded-xl bg-brand-700 text-white grid place-items-center text-2xl" aria-hidden="true">📷</span>
+            <div>
+              <p class="text-xs text-stone-500">Instagram</p>
+              <a href="https://instagram.com/" target="_blank" rel="noopener" class="font-medium hover:text-brand-700">@pichayapha.b</a>
+            </div>
+          </li>
+        </ul>
+
+        <!-- QR Code -->
+        <div class="mt-6 bg-white rounded-2xl p-5 border border-brand-100 shadow-sm flex items-center gap-5">
+          <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qr-line.png -->
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=8&color=751f2f&data=https%3A%2F%2Fline.me%2Fti%2Fp%2F~pichayapha.b"
+               alt="QR Code Line ของ พิชญาภา"
+               class="w-32 h-32 aspect-square object-cover rounded-xl border border-brand-100">
+          <div>
+            <p class="font-display font-semibold">สแกนเพื่อเพิ่มเพื่อนใน Line</p>
+            <p class="text-sm text-stone-500 mt-1">ใช้กล้องมือถือหรือแอป Line สแกน QR Code (รูปตัวอย่าง)</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== ฟอร์มส่งข้อความ ===== -->
+      <div>
+        <h2 class="font-display text-2xl font-bold text-brand-700 mb-6">ส่งข้อความถึงฉัน</h2>
+        <form id="contactForm" class="bg-white rounded-3xl border border-brand-100 shadow-sm p-6 md:p-8 space-y-5" novalidate>
+          <div>
+            <label for="name" class="block text-sm font-medium mb-1">ชื่อ-นามสกุล <span class="text-brand-600">*</span></label>
+            <input id="name" name="name" type="text" required placeholder="เช่น สมชาย ใจดี"
+                   class="w-full rounded-xl border border-stone-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500">
+            <p class="err hidden text-xs text-brand-600 mt-1">กรุณากรอกชื่อ</p>
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium mb-1">อีเมล <span class="text-brand-600">*</span></label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com"
+                   class="w-full rounded-xl border border-stone-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500">
+            <p class="err hidden text-xs text-brand-600 mt-1">กรุณากรอกอีเมลให้ถูกต้อง</p>
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-medium mb-1">ข้อความ <span class="text-brand-600">*</span></label>
+            <textarea id="message" name="message" rows="5" required placeholder="พิมพ์ข้อความของคุณที่นี่..."
+                      class="w-full rounded-xl border border-stone-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500"></textarea>
+            <p class="err hidden text-xs text-brand-600 mt-1">กรุณากรอกข้อความ</p>
+          </div>
+          <button type="submit" class="w-full px-6 py-3 rounded-full bg-brand-700 text-white font-medium hover:bg-brand-800 transition">ส่งข้อความ</button>
+          <p id="formOk" class="hidden rounded-xl bg-green-50 text-green-800 text-sm p-3 text-center" role="status">ส่งข้อความเรียบร้อยแล้ว ขอบคุณค่ะ 🙏 (เดโม่: ยังไม่ได้ส่งออกจริง)</p>
+        </form>
+        <!--
+          หมายเหตุ: เว็บไซต์แบบ Static ไม่มีเซิร์ฟเวอร์รับข้อความ จึงเป็นเดโม่เท่านั้น
+          หากต้องการให้ส่งอีเมลจริง ให้สมัคร Formspree / Getform แล้วเปลี่ยน <form> เป็น
+          <form action="https://formspree.io/f/xxxxxxx" method="POST"> และลบ JS ส่วน preventDefault ด้านล่าง
+        -->
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-brand-900 text-brand-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid md:grid-cols-3 gap-8">
+      <div>
+        <p class="font-display font-semibold text-white text-lg">พิชญาภา บัวเหลา</p>
+        <p class="text-sm mt-2 text-brand-200">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา<br>Portfolio สำหรับ TCAS รอบ Portfolio</p>
+      </div>
+      <div>
+        <p class="font-medium text-white mb-2">เมนู</p>
+        <ul class="text-sm space-y-1">
+          <li><a class="hover:text-white" href="index.html">หน้าแรก</a></li>
+          <li><a class="hover:text-white" href="about.html">ประวัติส่วนตัว</a></li>
+          <li><a class="hover:text-white" href="projects.html">ผลงาน</a></li>
+          <li><a class="hover:text-white" href="activities.html">กิจกรรม/เกียรติบัตร</a></li>
+          <li><a class="hover:text-white" href="contact.html">ติดต่อ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-medium text-white mb-2">ติดต่อ</p>
+        <p class="text-sm">pichayapha.portfolio@example.com<br>081-234-5678</p>
+      </div>
+    </div>
+    <div class="border-t border-brand-800 py-4 text-center text-xs text-brand-300">
+      © <span id="year"></span> พิชญาภา บัวเหลา. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // กันรูปแตก
+    const FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+      '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#f6dfe2"/><text x="50%" y="50%" fill="#8f2a3a" font-size="32" text-anchor="middle" font-family="sans-serif">Sample Image</text></svg>');
+    document.addEventListener('error', (e) => {
+      const t = e.target;
+      if (t.tagName === 'IMG' && t.src !== FALLBACK) t.src = FALLBACK;
+    }, true);
+
+    // ---------- ฟอร์มติดต่อ (เดโม่) ----------
+    const form = document.getElementById('contactForm');
+    const ok = document.getElementById('formOk');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      let valid = true;
+      ['name', 'email', 'message'].forEach((id) => {
+        const el = document.getElementById(id);
+        const err = el.parentElement.querySelector('.err');
+        const bad = !el.value.trim() || (id === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value));
+        err.classList.toggle('hidden', !bad);
+        el.classList.toggle('border-brand-500', bad);
+        if (bad) valid = false;
+      });
+      if (!valid) return;
+      ok.classList.remove('hidden');
+      form.reset();
+      setTimeout(() => ok.classList.add('hidden'), 6000);
+    });
+  </script>
+</body>
+</html>

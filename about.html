@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ประวัติส่วนตัว | Portfolio พิชญาภา บัวเหลา</title>
+  <meta name="description" content="ประวัติส่วนตัว การศึกษา GPAX ทักษะ และ Statement of Purpose ของ พิชญาภา บัวเหลา">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#fbf1f2', 100: '#f6dfe2', 200: '#ecbfc5', 300: '#dd929c', 400: '#c9606e',
+              500: '#ae3a4b', 600: '#8f2a3a', 700: '#751f2f', 800: '#5e1a28', 900: '#4a1521'
+            }
+          },
+          fontFamily: { sans: ['Sarabun', 'sans-serif'], display: ['Prompt', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=Sarabun:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-brand-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-display font-semibold text-lg text-brand-700 flex items-center gap-2">
+        <span class="w-9 h-9 rounded-full bg-brand-700 text-white grid place-items-center text-sm">พบ</span>
+        <span>พิชญาภา บัวเหลา</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-1" aria-label="เมนูหลัก">
+        <a href="index.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-stone-600 hover:bg-brand-50 hover:text-brand-700">หน้าแรก</a>
+        <a href="about.html" aria-current="page" class="px-3 py-2 rounded-full text-sm font-medium transition bg-brand-700 text-white">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-stone-600 hover:bg-brand-50 hover:text-brand-700">ผลงาน</a>
+        <a href="activities.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-stone-600 hover:bg-brand-50 hover:text-brand-700">กิจกรรม/เกียรติบัตร</a>
+        <a href="contact.html" class="px-3 py-2 rounded-full text-sm font-medium transition text-stone-600 hover:bg-brand-50 hover:text-brand-700">ติดต่อ</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg text-brand-700 hover:bg-brand-50" aria-label="เปิด/ปิดเมนู">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <nav id="mobileMenu" class="hidden md:hidden border-t border-brand-100 bg-white px-4 py-3 space-y-1" aria-label="เมนูมือถือ">
+      <a href="index.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-stone-600 hover:bg-brand-50">หน้าแรก</a>
+      <a href="about.html" aria-current="page" class="block px-3 py-2 rounded-lg text-sm font-medium bg-brand-700 text-white">ประวัติส่วนตัว</a>
+      <a href="projects.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-stone-600 hover:bg-brand-50">ผลงาน</a>
+      <a href="activities.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-stone-600 hover:bg-brand-50">กิจกรรม/เกียรติบัตร</a>
+      <a href="contact.html" class="block px-3 py-2 rounded-lg text-sm font-medium text-stone-600 hover:bg-brand-50">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= PAGE HEADER ================= -->
+    <section class="bg-gradient-to-r from-brand-800 to-brand-600 text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+        <p class="text-brand-200 text-sm">About Me</p>
+        <h1 class="font-display text-3xl md:text-4xl font-bold mt-1">ประวัติส่วนตัว</h1>
+      </div>
+    </section>
+
+    <!-- ================= INTRO ================= -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-14 grid md:grid-cols-5 gap-10 items-start">
+      <div class="md:col-span-2">
+        <!-- เปลี่ยนเป็นรูปถ่ายของคุณ/บรรยากาศการเรียน: images/about.jpg -->
+        <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=800&q=80"
+             alt="บรรยากาศการเรียนและการทำงานของพิชญาภา"
+             class="w-full aspect-square object-cover rounded-3xl shadow-lg">
+      </div>
+
+      <div class="md:col-span-3">
+        <h2 class="font-display text-2xl font-bold text-brand-700">ข้อมูลทั่วไป</h2>
+        <p class="mt-3 text-stone-600 leading-relaxed">
+          สวัสดีค่ะ ดิฉันชื่อ <strong>พิชญาภา บัวเหลา</strong> (ชื่อเล่น: ตัวอย่าง) กำลังศึกษาอยู่ชั้นมัธยมศึกษาปีที่ 6
+          โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา แผนการเรียนวิทย์-คณิต ชอบแก้ปัญหาด้วยตรรกะ ชอบสร้างสิ่งใหม่
+          และเชื่อว่าเทคโนโลยีช่วยให้ชีวิตผู้คนดีขึ้นได้
+        </p>
+        <dl class="mt-6 grid sm:grid-cols-2 gap-4 text-sm">
+          <div class="bg-white rounded-xl p-4 border border-brand-100"><dt class="text-stone-500">วันเกิด</dt><dd class="font-medium">1 มกราคม 2551 (ตัวอย่าง)</dd></div>
+          <div class="bg-white rounded-xl p-4 border border-brand-100"><dt class="text-stone-500">แผนการเรียน</dt><dd class="font-medium">วิทยาศาสตร์-คณิตศาสตร์</dd></div>
+          <div class="bg-white rounded-xl p-4 border border-brand-100"><dt class="text-stone-500">ภูมิลำเนา</dt><dd class="font-medium">กรุงเทพมหานคร</dd></div>
+          <div class="bg-white rounded-xl p-4 border border-brand-100"><dt class="text-stone-500">คณะ/สาขาเป้าหมาย</dt><dd class="font-medium">วิศวกรรมศาสตร์ (ตัวอย่าง)</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION + GPAX ================= -->
+    <section class="bg-white border-y border-brand-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 grid md:grid-cols-2 gap-10">
+        <div>
+          <h2 class="font-display text-2xl font-bold text-brand-700 mb-6">ประวัติการศึกษา</h2>
+          <ol class="relative border-l-2 border-brand-200 ml-3 space-y-8">
+            <li class="pl-6 relative">
+              <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-brand-700 ring-4 ring-brand-100"></span>
+              <p class="text-sm text-brand-600 font-medium">2564 – ปัจจุบัน</p>
+              <p class="font-semibold">มัธยมศึกษาตอนปลาย (ม.4–ม.6)</p>
+              <p class="text-stone-600 text-sm">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา · แผนการเรียนวิทย์-คณิต</p>
+            </li>
+            <li class="pl-6 relative">
+              <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-brand-400 ring-4 ring-brand-100"></span>
+              <p class="text-sm text-brand-600 font-medium">2561 – 2563</p>
+              <p class="font-semibold">มัธยมศึกษาตอนต้น (ม.1–ม.3)</p>
+              <p class="text-stone-600 text-sm">โรงเรียนตัวอย่าง กรุงเทพมหานคร · GPA 3.90</p>
+            </li>
+            <li class="pl-6 relative">
+              <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-brand-300 ring-4 ring-brand-100"></span>
+              <p class="text-sm text-brand-600 font-medium">2555 – 2560</p>
+              <p class="font-semibold">ประถมศึกษา (ป.1–ป.6)</p>
+              <p class="text-stone-600 text-sm">โรงเรียนตัวอย่าง กรุงเทพมหานคร</p>
+            </li>
+          </ol>
+        </div>
+
+        <div>
+          <h2 class="font-display text-2xl font-bold text-brand-700 mb-6">ผลการเรียน (GPAX)</h2>
+          <div class="rounded-2xl bg-brand-700 text-white p-6 flex items-center gap-6">
+            <p class="font-display text-6xl font-bold">3.85</p>
+            <div>
+              <p class="font-medium">GPAX สะสม (ตัวอย่าง)</p>
+              <p class="text-sm text-brand-200">ถึงภาคเรียนที่ 1 ชั้น ม.6</p>
+            </div>
+          </div>
+          <ul class="mt-5 space-y-3 text-sm">
+            <li>
+              <div class="flex justify-between"><span>คณิตศาสตร์</span><span class="font-medium">3.92</span></div>
+              <div class="h-2 bg-brand-100 rounded-full"><div class="h-2 bg-brand-600 rounded-full" style="width:98%"></div></div>
+            </li>
+            <li>
+              <div class="flex justify-between"><span>วิทยาศาสตร์ (ฟิสิกส์/เคมี/ชีววิทยา)</span><span class="font-medium">3.88</span></div>
+              <div class="h-2 bg-brand-100 rounded-full"><div class="h-2 bg-brand-600 rounded-full" style="width:97%"></div></div>
+            </li>
+            <li>
+              <div class="flex justify-between"><span>ภาษาอังกฤษ</span><span class="font-medium">3.80</span></div>
+              <div class="h-2 bg-brand-100 rounded-full"><div class="h-2 bg-brand-600 rounded-full" style="width:95%"></div></div>
+            </li>
+            <li>
+              <div class="flex justify-between"><span>คอมพิวเตอร์/เทคโนโลยี</span><span class="font-medium">4.00</span></div>
+              <div class="h-2 bg-brand-100 rounded-full"><div class="h-2 bg-brand-600 rounded-full" style="width:100%"></div></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATEMENT OF PURPOSE ================= -->
+    <section class="max-w-4xl mx-auto px-4 sm:px-6 py-14">
+      <h2 class="font-display text-2xl font-bold text-brand-700 mb-6">Statement of Purpose</h2>
+      <div class="bg-white rounded-3xl border-l-8 border-brand-700 shadow-sm p-6 md:p-10 text-stone-700 leading-8 space-y-4">
+        <p>
+          ดิฉันเริ่มสนใจเทคโนโลยีตั้งแต่ได้เขียนโปรแกรมแรกในชั่วโมงคอมพิวเตอร์ตอน ม.2
+          ความรู้สึกที่ได้เห็นโค้ดไม่กี่บรรทัดทำให้เกิดผลลัพธ์จริงเป็นแรงผลักดันให้ดิฉันค้นคว้าต่อเนื่องมาจนถึงปัจจุบัน
+        </p>
+        <p>
+          ตลอดการศึกษาระดับมัธยมปลาย ดิฉันได้ทำโครงงานที่นำความรู้วิทยาศาสตร์และการเขียนโปรแกรมมาแก้ปัญหาใกล้ตัว
+          เช่น ระบบตรวจวัดคุณภาพน้ำในโรงเรียน และแอปช่วยวางแผนการเรียน
+          ซึ่งสอนให้ดิฉันรู้ว่าการเรียนรู้ที่ดีที่สุดคือการลงมือทำ ล้มเหลว และปรับปรุงซ้ำ ๆ
+        </p>
+        <p>
+          ดิฉันตั้งใจศึกษาต่อในสาขาวิศวกรรมคอมพิวเตอร์ เพื่อพัฒนาความรู้เชิงลึกด้านระบบ ปัญญาประดิษฐ์ และการวิเคราะห์ข้อมูล
+          และนำไปสร้างสรรค์นวัตกรรมที่ช่วยยกระดับคุณภาพชีวิตของคนในสังคม
+          ดิฉันเชื่อว่าความมุ่งมั่น ความรับผิดชอบ และทักษะการทำงานเป็นทีมที่สั่งสมมา จะช่วยให้ดิฉันเติบโตเป็นนักศึกษาที่ดีของมหาวิทยาลัยได้
+        </p>
+        <!-- แก้ไขข้อความ Statement of Purpose ทั้งหมดให้เป็นเรื่องราวของคุณเอง -->
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="bg-brand-50 border-t border-brand-100">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14">
+        <h2 class="font-display text-2xl font-bold text-brand-700 mb-8 text-center">ทักษะความสามารถ</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+          <div class="bg-white rounded-2xl p-5 shadow-sm border border-brand-100 flex gap-4">
+            <div class="w-12 h-12 shrink-0 rounded-xl bg-brand-700 text-white grid place-items-center text-2xl" aria-hidden="true">💻</div>
+            <div class="flex-1">
+              <p class="font-semibold">การเขียนโปรแกรม</p>
+              <p class="text-sm text-stone-500">Python, JavaScript, HTML/CSS</p>
+              <div class="h-2 bg-brand-100 rounded-full mt-2"><div class="h-2 bg-brand-600 rounded-full" style="width:85%"></div></div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 shadow-sm border border-brand-100 flex gap-4">
+            <div class="w-12 h-12 shrink-0 rounded-xl bg-brand-700 text-white grid place-items-center text-2xl" aria-hidden="true">📊</div>
+            <div class="flex-1">
+              <p class="font-semibold">วิเคราะห์ข้อมูล</p>
+              <p class="text-sm text-stone-500">Excel, Google Sheets, Pandas</p>
+              <div class="h-2 bg-brand-100 rounded-full mt-2"><div class="h-2 bg-brand-600 rounded-full" style="width:80%"></div></div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 shadow-sm border border-brand-100 flex gap-4">
+            <div class="w-12 h-12 shrink-0 rounded-xl bg-brand-700 text-white grid place-items-center text-2xl" aria-hidden="true">🔬</div>
+            <div class="flex-1">
+              <p class="font-semibold">การทดลองวิทยาศาสตร์</p>
+              <p class="text-sm text-stone-500">ออกแบบการทดลอง เขียนรายงาน</p>
+              <div class="h-2 bg-brand-100 rounded-full mt-2"><div class="h-2 bg-brand-600 rounded-full" style="width:88%"></div></div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 shadow-sm border border-brand-100 flex gap-4">
+            <div class="w-12 h-12 shrink-0 rounded-xl bg-brand-700 text-white grid place-items-center text-2xl" aria-hidden="true">🌐</div>
+            <div class="flex-1">
+              <p class="font-semibold">ภาษาอังกฤษ</p>
+              <p class="text-sm text-stone-500">IELTS 6.5 (ตัวอย่าง)</p>
+              <div class="h-2 bg-brand-100 rounded-full mt-2"><div class="h-2 bg-brand-600 rounded-full" style="width:78%"></div></div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 shadow-sm border border-brand-100 flex gap-4">
+            <div class="w-12 h-12 shrink-0 rounded-xl bg-brand-700 text-white grid place-items-center text-2xl" aria-hidden="true">🎨</div>
+            <div class="flex-1">
+              <p class="font-semibold">ออกแบบกราฟิก</p>
+              <p class="text-sm text-stone-500">Canva, Figma</p>
+              <div class="h-2 bg-brand-100 rounded-full mt-2"><div class="h-2 bg-brand-600 rounded-full" style="width:75%"></div></div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-5 shadow-sm border border-brand-100 flex gap-4">
+            <div class="w-12 h-12 shrink-0 rounded-xl bg-brand-700 text-white grid place-items-center text-2xl" aria-hidden="true">🤝</div>
+            <div class="flex-1">
+              <p class="font-semibold">ภาวะผู้นำและทำงานเป็นทีม</p>
+              <p class="text-sm text-stone-500">ประธานชมรม การสื่อสาร การนำเสนอ</p>
+              <div class="h-2 bg-brand-100 rounded-full mt-2"><div class="h-2 bg-brand-600 rounded-full" style="width:90%"></div></div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-10">
+          <a href="projects.html" class="inline-block px-6 py-3 rounded-full bg-brand-700 text-white font-medium hover:bg-brand-800 transition">ดูผลงานของฉัน →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-brand-900 text-brand-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid md:grid-cols-3 gap-8">
+      <div>
+        <p class="font-display font-semibold text-white text-lg">พิชญาภา บัวเหลา</p>
+        <p class="text-sm mt-2 text-brand-200">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา<br>Portfolio สำหรับ TCAS รอบ Portfolio</p>
+      </div>
+      <div>
+        <p class="font-medium text-white mb-2">เมนู</p>
+        <ul class="text-sm space-y-1">
+          <li><a class="hover:text-white" href="index.html">หน้าแรก</a></li>
+          <li><a class="hover:text-white" href="about.html">ประวัติส่วนตัว</a></li>
+          <li><a class="hover:text-white" href="projects.html">ผลงาน</a></li>
+          <li><a class="hover:text-white" href="activities.html">กิจกรรม/เกียรติบัตร</a></li>
+          <li><a class="hover:text-white" href="contact.html">ติดต่อ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-medium text-white mb-2">ติดต่อ</p>
+        <p class="text-sm">pichayapha.portfolio@example.com<br>081-234-5678</p>
+      </div>
+    </div>
+    <div class="border-t border-brand-800 py-4 text-center text-xs text-brand-300">
+      © <span id="year"></span> พิชญาภา บัวเหลา. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // กันรูปแตก
+    const FALLBACK = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+      '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#f6dfe2"/><text x="50%" y="50%" fill="#8f2a3a" font-size="32" text-anchor="middle" font-family="sans-serif">Sample Image</text></svg>');
+    document.addEventListener('error', (e) => {
+      const t = e.target;
+      if (t.tagName === 'IMG' && t.src !== FALLBACK) t.src = FALLBACK;
+    }, true);
+  </script>
+</body>
+</html>
